@@ -1,0 +1,25 @@
+﻿ESCAPISTS 2 LAN - para copiar a mano
+
+Es lo mismo que pone el instalador. Solo añade archivos: no reemplaza ninguno del juego ni toca tus partidas.
+
+PONERLO
+1. Cierra The Escapists 2.
+2. En Steam: clic derecho en The Escapists 2 > Administrar > Explorar archivos locales (o Ver archivos locales).
+   Se abre la carpeta del juego, donde está TheEscapists2.exe.
+3. Abre la carpeta "Copiar en la carpeta del juego" de este ZIP, selecciona todo lo que hay DENTRO y cópialo ahí.
+   Si ya usas BepInEx 5 de 32 bits, copia solo BepInEx\plugins\EscapistsLAN dentro de tu BepInEx\plugins.
+4. Abre el juego desde Steam. En el menú principal aparece la ficha JUGAR POR LAN.
+
+QUITARLO
+Con el juego cerrado, borra BepInEx\plugins\EscapistsLAN. Si no usas otros mods, borra también la carpeta BepInEx y los
+archivos winhttp.dll, doorstop_config.ini y .doorstop_version.
+
+JUGAR
+1. Todos con este mod, la misma versión del juego y en la misma red: la de casa o la misma VPN (ZeroTier, Tailscale,
+   Radmin, Hamachi).
+2. Uno: JUGAR POR LAN > CREAR PARTIDA, dicta la dirección que sale en grande y elige prisión.
+3. Los demás: JUGAR POR LAN > UNIRSE A UNA PARTIDA y escriben esa dirección.
+La primera vez, si Windows pregunta a quien crea la partida, tiene que permitirlo en redes privadas y públicas.
+
+Si algo falla: https://github.com/StevenCarrilloLoor/juego-escapists2-lan
+Las licencias de BepInEx y de lo que usa están en LICENCIAS-BepInEx.txt.

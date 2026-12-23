@@ -1,0 +1,28 @@
+# Compilados (se rehacen con servidor\compilar.ps1, pruebas\probar.ps1, pruebas\probar-plugin.ps1 y plugin\compilar.ps1)
+servidor/bin/
+pruebas/bin/
+plugin/bin/
+# Registros en bruto de los ensayos
+docs/evidencia/*/dos-*/*-pun.log
+docs/evidencia/*/dos-*/*-red-traza.jsonl
+docs/evidencia/*/dos-*/*-LogOutput.log
+# Copia de la librería cliente del juego (privativa): la copia probar.ps1 desde la carpeta del juego
+pruebas/lib/
+# Material de diseño
+diseno/
+
+# Capturas y volcados de la interfaz
+docs/evidencia/*-interfaz/
+
+# Los mismos registros, en cualquier subcarpeta
+docs/evidencia/**/*-pun.log
+docs/evidencia/**/*-red-traza.jsonl
+docs/evidencia/**/*-LogOutput.log
+# El instalador compilado (lleva dentro BepInEx y la DLL del plugin): se rehace con distribucion\compilar.ps1
+distribucion/bin/
+# Python
+__pycache__/
+# De este PC: icono de la carpeta y accesos directos
+icono.ico
+desktop.ini
+*.lnk
