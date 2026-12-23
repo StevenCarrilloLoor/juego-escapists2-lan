@@ -227,7 +227,7 @@ def preso_con_lata(l: Lienzo, x, y, piel, pelo, hacia_derecha=True):
     l.punto(col(19), y + 11, p["t"])
     lata_x = col(19) if hacia_derecha else col(19) - 5
     lata(l, lata_x, y + 4, hacia_derecha)
-    return (col(25) if hacia_derecha else col(25)), y + 7
+    return col(25), y + 7
 
 
 def lata(l: Lienzo, x, y, hacia_derecha=True):
